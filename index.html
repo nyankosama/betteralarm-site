@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F2EE">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D0F0E">
+  <meta name="description" content="betterAlarm is a focused iOS 26.1+ alarm app for critical far-future and recurring dates, powered by native AlarmKit with zero tracking and pure local storage.">
+  <title>betterAlarm — Critical Alarms for iOS</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <a class="brand" href="./" data-nav-link>
+          <img class="brand-icon" src="./assets/favicon.svg" alt="" width="26" height="26">
+          <span>betterAlarm</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="nav-link" href="./" aria-current="page" data-nav-link data-i18n="nav.overview">Overview</a>
+          <a class="nav-link" href="./privacy/" data-nav-link data-i18n="nav.privacy">Privacy</a>
+          <a class="nav-link" href="./support/" data-nav-link data-i18n="nav.support">Support</a>
+        </nav>
+      </div>
+      <div class="controls-row">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="zh-Hans" aria-pressed="false">简中</button>
+          <button type="button" class="lang-btn" data-lang-btn="zh-Hant" aria-pressed="false">繁中</button>
+          <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
+          <button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="false">한국어</button>
+        </div>
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle color theme" title="Toggle color theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span class="tabular" data-i18n="home.eyebrow">iOS 26.1+ · Native AlarmKit</span>
+      </div>
+      <h1 data-i18n="home.h1">Never miss the dates that truly matter.</h1>
+      <p class="lead" data-i18n="home.lead">betterAlarm is built for the handful of high-stakes moments each year—visa renewals, tax deadlines, ticket drops, and recurring bills—that you simply cannot afford to miss.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./support/" data-nav-link data-i18n="home.ctaSupport">Support &amp; User Guide</a>
+        <a class="btn btn-secondary" href="./privacy/" data-nav-link data-i18n="home.ctaPrivacy">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="home.sectionCore">Designed for Certainty</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3 data-i18n="home.f1Title">Far-Future &amp; Breaks Silent Mode</h3>
+          <p data-i18n="home.f1Desc">Schedule alarms weeks, months, or years ahead. Powered by Apple’s native AlarmKit to ring on time even in Silent or Focus mode—and after force-quitting or rebooting your iPhone.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.f2Title">Complete Recurrence Rules</h3>
+          <p data-i18n="home.f2Desc">Supports daily, weekdays, multi-weekday, monthly with smart 29/30/31 month-end clamping, quarterly, yearly, custom intervals, and optional end conditions.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.f3Title">Unconfirmed Follow-Up Loop</h3>
+          <p data-i18n="home.f3Desc">Slide to stop on the Lock Screen to finish immediately. Missed or hidden alarms keep following up automatically (default every 5 min, up to 5 times) with a Dynamic Island countdown.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.f4Title">Year &amp; Month Calendar</h3>
+          <p data-i18n="home.f4Desc">Switch cleanly between List and Calendar in a single home screen. Zoom out to a 3×4 year overview or scroll continuously by month with one-tap Jump to Next Alarm.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.f5Title">Anchored City Time Zones</h3>
+          <p data-i18n="home.f5Desc">Use Local Time by default, or lock any alarm to a specific IANA city time zone so international flights, meetings, and releases stay exact across Daylight Saving changes.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.f6Title">Optional Pre-Alerts</h3>
+          <p data-i18n="home.f6Desc">Independently toggle 1-day and 1-hour advance reminders delivered as standard notifications—giving you quiet heads-up without breaking Silent mode or shifting the main alarm.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card card-accent">
+        <h2 data-i18n="home.sectionBoundaries">Deliberately Simple &amp; Private</h2>
+        <p data-i18n="home.boundariesLead">No cluttered to-do checklists, no sign-in walls, no cloud sync, no streaks, and no paywalls. Your alarms stay strictly on your iPhone.</p>
+        <div class="pill-row">
+          <span class="pill pill-signal" data-i18n="home.b1">100% On-Device Storage</span>
+          <span class="pill" data-i18n="home.b2">Zero Accounts &amp; Zero Cloud</span>
+          <span class="pill" data-i18n="home.b3">Zero Tracking &amp; Zero Ads</span>
+          <span class="pill" data-i18n="home.b4">Free · No Paywall</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="home.sectionLinks">Documentation</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3 data-i18n="home.cardPrivacyTitle">Privacy Policy</h3>
+          <p data-i18n="home.cardPrivacyDesc">Learn how betterAlarm stores everything locally on your device, collects zero personal data, and uses AlarmKit &amp; Notification permissions strictly for your alarms.</p>
+          <p><a href="./privacy/" data-nav-link data-i18n="home.cardPrivacyCta">Read Privacy Policy →</a></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.cardSupportTitle">Support &amp; FAQ</h3>
+          <p data-i18n="home.cardSupportDesc">Step-by-step guide to Lock Screen actions, follow-up reminders, fullscreen single-tap confirmation, troubleshooting, and direct contact channels.</p>
+          <p><a href="./support/" data-nav-link data-i18n="home.cardSupportCta">Open Support Guide →</a></p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span data-i18n="footer.tagline">betterAlarm · Local-first critical alarms for iOS 26.1+</span>
+      <div class="footer-links">
+        <a href="./privacy/" data-nav-link data-i18n="nav.privacy">Privacy</a>
+        <a href="./support/" data-nav-link data-i18n="nav.support">Support</a>
+        <a href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer" data-i18n="footer.issues">GitHub Issues</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./assets/i18n.js" defer></script>
+</body>
+</html>
