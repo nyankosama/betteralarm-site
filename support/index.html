@@ -6,33 +6,135 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F2EE">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D0F0E">
-  <meta name="description" content="Support and FAQ for betterAlarm (iOS 26.1+): Lock Screen slide to stop, unconfirmed follow-up reminders, fullscreen confirmation, recurrence, time zones, and contact channels.">
-  <title>Support — betterAlarm</title>
+  <meta name="apple-itunes-app" content="app-id=6840297720">
+  <meta name="description" content="Support and FAQ for BetterAlarm (iOS 26.1+): Silent-mode AlarmKit ringing, follow-up reminders, snoozing, recurrence, time zones, and one-time Pro purchase.">
+  <title>Support &amp; FAQ — BetterAlarm</title>
+  <link rel="canonical" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <link rel="alternate" hreflang="en" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nyankosama.github.io/betteralarm-site/zh-hans/support/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nyankosama.github.io/betteralarm-site/zh-hant/support/">
+  <link rel="alternate" hreflang="ja" href="https://nyankosama.github.io/betteralarm-site/ja/support/">
+  <link rel="alternate" hreflang="ko" href="https://nyankosama.github.io/betteralarm-site/ko/support/">
+  <link rel="alternate" hreflang="x-default" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BetterAlarm">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Support &amp; FAQ — BetterAlarm">
+  <meta property="og:description" content="Support and FAQ for BetterAlarm (iOS 26.1+): Silent-mode AlarmKit ringing, follow-up reminders, snoozing, recurrence, time zones, and one-time Pro purchase.">
+  <meta property="og:url" content="https://nyankosama.github.io/betteralarm-site/support/">
+  <meta property="og:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Support &amp; FAQ — BetterAlarm">
+  <meta name="twitter:description" content="Support and FAQ for BetterAlarm (iOS 26.1+): Silent-mode AlarmKit ringing, follow-up reminders, snoozing, recurrence, time zones, and one-time Pro purchase.">
+  <meta name="twitter:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why didn’t my alarm ring in Silent or Focus mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Make sure System Alarm (AlarmKit) permission is turned on in iOS Settings → BetterAlarm, and verify the alarm card doesn’t show an inactive badge. BetterAlarm requires iOS 26.1 or later for native AlarmKit alerts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will alarms still ring if I close the app or restart my iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Main alarms are scheduled directly at the iOS system level via AlarmKit, so they ring on time even if you swipe-close BetterAlarm or restart your iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the follow-up interval or repeat count?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tap the gear icon (⚙) in the top-left corner of the home screen to adjust the global follow-up interval (3, 5, or 10 minutes) and maximum repeats (3, 5, or 8 times)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does snoozing a repeating alarm shift future dates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Snoozing only moves the current occurrence. Once you end it, the next occurrence stays anchored to your original schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does monthly repeat handle the 29th, 30th, or 31st?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In shorter months like February or April, BetterAlarm automatically lands on the last day of that month, then returns to your original day in longer months."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why didn’t the 1-day or 1-hour pre-alert break Silent mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That’s intentional. Advance pre-alerts use standard iOS notifications for a quiet heads-up without breaking Silent mode. Only your main alarm uses AlarmKit to ring through Silent and Focus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do city time zones work when traveling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Local Time follows wherever your iPhone currently is. When you lock an alarm to a city like Tokyo, New York, or London, it fires at that city’s exact wall-clock time and handles Daylight Saving Time automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Free vs. Pro Lifetime pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free forever includes up to 2 active alarms at once with 100% of features unlocked. Existing alarms are never disabled or blocked from editing. Paying once ($5.99 USD, one-time, no subscription) unlocks unlimited active alarms forever, with Family Sharing and Restore Purchases in Settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there cloud sync or account backup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. BetterAlarm intentionally stores all data locally on your iPhone with zero accounts and zero servers to stay fast, reliable, and completely private."
+      }
+    }
+  ]
+}
+  </script>
 </head>
-<body data-page="support">
+<body data-page="support" data-site-root="../">
   <header class="site-header">
     <div class="header-inner">
       <div class="brand-row">
-        <a class="brand" href="../" data-nav-link>
+        <a class="brand" href="../">
           <img class="brand-icon" src="../assets/favicon.svg" alt="" width="26" height="26">
-          <span>betterAlarm</span>
+          <span>BetterAlarm</span>
         </a>
         <nav class="nav-links" aria-label="Main navigation">
-          <a class="nav-link" href="../" data-nav-link data-i18n="nav.overview">Overview</a>
-          <a class="nav-link" href="../privacy/" data-nav-link data-i18n="nav.privacy">Privacy</a>
-          <a class="nav-link" href="./" aria-current="page" data-nav-link data-i18n="nav.support">Support</a>
+          <a class="nav-link" href="../">Overview</a>
+          <a class="nav-link" href="../privacy/">Privacy</a>
+          <a class="nav-link" href="../support/" aria-current="page">Support</a>
         </nav>
       </div>
       <div class="controls-row">
-        <div class="lang-switcher" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang-btn="zh-Hans" aria-pressed="false">简中</button>
-          <button type="button" class="lang-btn" data-lang-btn="zh-Hant" aria-pressed="false">繁中</button>
-          <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
-          <button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="false">한국어</button>
-        </div>
+        <nav class="lang-switcher" aria-label="Language">
+          <a class="lang-btn" href="../support/" hreflang="en" aria-current="true">EN</a>
+          <a class="lang-btn" href="../zh-hans/support/" hreflang="zh-Hans">简中</a>
+          <a class="lang-btn" href="../zh-hant/support/" hreflang="zh-Hant">繁中</a>
+          <a class="lang-btn" href="../ja/support/" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="../ko/support/" hreflang="ko">한국어</a>
+        </nav>
         <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle color theme" title="Toggle color theme">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/>
@@ -42,138 +144,144 @@
       </div>
     </div>
   </header>
-
   <main class="container">
     <section class="hero">
       <div class="eyebrow">
         <span class="eyebrow-dot" aria-hidden="true"></span>
-        <span data-i18n="support.eyebrow">Support &amp; User Guide</span>
+        <span>Support &amp; User Guide</span>
       </div>
-      <h1 data-i18n="support.h1">How betterAlarm works</h1>
-      <p class="lead" data-i18n="support.lead">A quick guide to Lock Screen actions, automatic follow-up reminders, fullscreen confirmation, recurrence, and troubleshooting—plus direct ways to reach us.</p>
-      <p class="meta-line tabular" data-i18n="support.req">Requires iPhone running iOS 26.1 or later.</p>
+      <h1>How BetterAlarm works</h1>
+      <p class="lead">A quick guide to Lock Screen actions, follow-up reminders, fullscreen confirmation, recurrence, pricing, and troubleshooting—plus direct ways to reach us.</p>
+      <p class="meta-line tabular">Requires iPhone running iOS 26.1 or later.</p>
+      <div class="cta-row">
+        <a class="appstore-badge" href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.82 1.13-1.95 1-3.09-.97.04-2.15.65-2.84 1.46-.62.72-1.17 1.88-1.02 2.99 1.08.08 2.18-.55 2.86-1.36z"/></svg><span class="appstore-badge-text"><span class="appstore-badge-sub">Download on the</span><span class="appstore-badge-main">App Store</span></span></a>
+      </div>
     </section>
 
     <section class="section">
-      <h2 class="section-title" data-i18n="support.sectionFlow">Ringing &amp; Confirmation Flow</h2>
+      <h2 class="section-title">Ringing &amp; Confirmation Flow</h2>
       <div class="grid-3">
         <article class="step-card">
           <span class="step-num">1</span>
-          <h3 data-i18n="support.step1Title">Lock Screen Ringing</h3>
-          <p data-i18n="support.step1Desc">When an alarm fires through Silent or Focus mode, slide to stop to finish immediately—or tap Snooze to open the fullscreen handler.</p>
+          <h3>Lock Screen Ringing</h3>
+          <p>When an alarm rings through Silent or Focus mode, slide to stop to end it right away—or tap Snooze to open the fullscreen screen.</p>
         </article>
         <article class="step-card">
           <span class="step-num">2</span>
-          <h3 data-i18n="support.step2Title">Unconfirmed Follow-Up</h3>
-          <p data-i18n="support.step2Desc">If you miss the ring or tap Hide inside the app, betterAlarm automatically follows up every 5 minutes (up to 5 times by default) with a live countdown on Dynamic Island.</p>
+          <h3>Automatic Follow-Up</h3>
+          <p>If you miss the ring or tap Hide inside the app, BetterAlarm rings again every 5 minutes (up to 5 times by default) with a live Dynamic Island countdown.</p>
         </article>
         <article class="step-card">
           <span class="step-num">3</span>
-          <h3 data-i18n="support.step3Title">Fullscreen Handler</h3>
-          <p data-i18n="support.step3Desc">Tap the Dynamic Island, Lock Screen banner, or Snooze to open the fullscreen console: Hide for now, Snooze to an exact time, or single-tap Confirm &amp; End.</p>
+          <h3>Fullscreen Screen</h3>
+          <p>Tap the Dynamic Island, Lock Screen banner, or Snooze to open the fullscreen handler: Hide for now, Snooze to an exact time, or tap End Alarm once.</p>
         </article>
       </div>
     </section>
 
     <section class="section">
-      <h2 class="section-title" data-i18n="support.sectionActions">Lock Screen &amp; In-App Actions</h2>
+      <h2 class="section-title">Lock Screen &amp; In-App Actions</h2>
       <article class="card">
-        <h3 data-i18n="support.lockHeading">On the Lock Screen (2 Actions)</h3>
+        <h3>On the Lock Screen (2 Actions)</h3>
         <div class="action-list">
           <div class="action-item">
-            <span class="action-tag signal" data-i18n="support.actSlideTag">Slide to Stop</span>
-            <span class="action-desc" data-i18n="support.actSlideDesc">Confirms and ends this alarm immediately. Clears all remaining follow-up rings, pre-alerts, and Live Activity. Recurring alarms automatically advance to the next cycle.</span>
+            <span class="action-tag signal">Slide to Stop</span>
+            <span class="action-desc">Confirms and ends this alarm immediately. Clears all remaining follow-up rings, pre-alerts, and Live Activity. Repeating alarms advance to the next date.</span>
           </div>
           <div class="action-item">
-            <span class="action-tag" data-i18n="support.actSnoozeTag">Snooze</span>
-            <span class="action-desc" data-i18n="support.actSnoozeDesc">Stops the current sound and opens betterAlarm’s fullscreen handler so you can pick an exact snooze duration or confirm completion.</span>
+            <span class="action-tag">Snooze</span>
+            <span class="action-desc">Stops the current sound and opens BetterAlarm’s fullscreen handler so you can pick an exact snooze time or end the alarm.</span>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <h3 data-i18n="support.fullHeading">In-App Fullscreen Handler (3 Actions)</h3>
+        <h3>In-App Fullscreen Handler (3 Actions)</h3>
         <div class="action-list">
           <div class="action-item">
-            <span class="action-tag" data-i18n="support.actHideTag">Hide</span>
-            <span class="action-desc" data-i18n="support.actHideDesc">Silences the current ring and minimizes the screen while keeping the alarm unconfirmed—so follow-up reminders continue automatically on schedule.</span>
+            <span class="action-tag">Hide</span>
+            <span class="action-desc">Stops the current ring and closes the screen while keeping the alarm unconfirmed—so follow-up rings keep coming on schedule.</span>
           </div>
           <div class="action-item">
-            <span class="action-tag" data-i18n="support.actDeferTag">Snooze</span>
-            <span class="action-desc" data-i18n="support.actDeferDesc">Choose 15 min, 30 min, 1 hr, or a custom offset (10–240 min). Cancels remaining 5-minute follow-ups and schedules one exact new ring time without shifting recurring anchors.</span>
+            <span class="action-tag">Snooze</span>
+            <span class="action-desc">Pick 15 min, 30 min, 1 hr, or custom (10–240 min). Cancels remaining 5-minute backups and schedules one exact time without shifting future repeating dates.</span>
           </div>
           <div class="action-item">
-            <span class="action-tag signal" data-i18n="support.actConfirmTag">Confirm &amp; End</span>
-            <span class="action-desc" data-i18n="support.actConfirmDesc">A single tap immediately confirms and finishes this occurrence, clears every remaining follow-up slot and Live Activity, and advances recurring alarms to their next scheduled date.</span>
+            <span class="action-tag signal">End Alarm</span>
+            <span class="action-desc">A single tap confirms and finishes this alarm immediately, clears every follow-up slot and Live Activity, and advances repeating alarms to the next cycle.</span>
           </div>
         </div>
       </article>
     </section>
 
     <section class="section">
-      <h2 class="section-title" data-i18n="support.sectionFaq">Frequently Asked Questions</h2>
+      <h2 class="section-title">Frequently Asked Questions</h2>
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary data-i18n="support.q1">Why didn’t my alarm ring in Silent or Focus mode?</summary>
-          <div class="faq-answer" data-i18n="support.a1">Make sure System Alarm (AlarmKit) permission is enabled in iOS Settings → betterAlarm, and check that the alarm card does not display an inactive badge. betterAlarm requires iOS 26.1 or later for native AlarmKit alerts.</div>
+          <summary>Why didn’t my alarm ring in Silent or Focus mode?</summary>
+          <div class="faq-answer">Make sure System Alarm (AlarmKit) permission is turned on in iOS Settings → BetterAlarm, and verify the alarm card doesn’t show an inactive badge. BetterAlarm requires iOS 26.1 or later for native AlarmKit alerts.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q2">Will alarms still ring if I swipe-close the app or restart my iPhone?</summary>
-          <div class="faq-answer" data-i18n="support.a2">Yes. Strong alarms are registered directly with iOS via AlarmKit at the system level, so they fire on time even if betterAlarm is closed or your iPhone restarts.</div>
+          <summary>Will alarms still ring if I close the app or restart my iPhone?</summary>
+          <div class="faq-answer">Yes. Main alarms are scheduled directly at the iOS system level via AlarmKit, so they ring on time even if you swipe-close BetterAlarm or restart your iPhone.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q3">Can I change the follow-up interval or maximum repeat count?</summary>
-          <div class="faq-answer" data-i18n="support.a3">Yes. Tap the gear icon (⚙) in the top-left corner of the home screen to adjust the global follow-up interval (3, 5, or 10 minutes) and maximum repeats (3, 5, or 8 times).</div>
+          <summary>Can I change the follow-up interval or repeat count?</summary>
+          <div class="faq-answer">Yes. Tap the gear icon (⚙) in the top-left corner of the home screen to adjust the global follow-up interval (3, 5, or 10 minutes) and maximum repeats (3, 5, or 8 times).</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q4">Does snoozing a recurring alarm shift future occurrences?</summary>
-          <div class="faq-answer" data-i18n="support.a4">No. Snoozing only reschedules the current occurrence. Once you confirm and finish it, the next occurrence remains anchored to your original recurrence schedule.</div>
+          <summary>Does snoozing a repeating alarm shift future dates?</summary>
+          <div class="faq-answer">No. Snoozing only moves the current occurrence. Once you end it, the next occurrence stays anchored to your original schedule.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q5">How does monthly recurrence handle the 29th, 30th, or 31st?</summary>
-          <div class="faq-answer" data-i18n="support.a5">In shorter months (such as February or April), betterAlarm automatically clamps the alarm to the last day of that month, then restores your original anchor day in longer months.</div>
+          <summary>How does monthly repeat handle the 29th, 30th, or 31st?</summary>
+          <div class="faq-answer">In shorter months like February or April, BetterAlarm automatically lands on the last day of that month, then returns to your original day in longer months.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q6">Why didn’t the 1-day or 1-hour pre-alert break Silent mode?</summary>
-          <div class="faq-answer" data-i18n="support.a6">By design, optional pre-alerts are delivered as regular iOS notifications so they give you a gentle heads-up without breaking Silent mode. Only your main alarm uses AlarmKit to break through Silent and Focus modes.</div>
+          <summary>Why didn’t the 1-day or 1-hour pre-alert break Silent mode?</summary>
+          <div class="faq-answer">That’s intentional. Advance pre-alerts use standard iOS notifications for a quiet heads-up without breaking Silent mode. Only your main alarm uses AlarmKit to ring through Silent and Focus.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q7">How do anchored city time zones work when traveling?</summary>
-          <div class="faq-answer" data-i18n="support.a7">Local Time follows wherever your iPhone currently is. When you anchor an alarm to a specific city (such as Tokyo, New York, or London), it rings at that city’s exact wall-clock time regardless of where you travel and adjusts automatically for Daylight Saving Time.</div>
+          <summary>How do city time zones work when traveling?</summary>
+          <div class="faq-answer">Local Time follows wherever your iPhone currently is. When you lock an alarm to a city like Tokyo, New York, or London, it fires at that city’s exact wall-clock time and handles Daylight Saving Time automatically.</div>
         </details>
         <details class="faq-item">
-          <summary data-i18n="support.q8">Is there cloud sync or account backup?</summary>
-          <div class="faq-answer" data-i18n="support.a8">No. betterAlarm intentionally stores all data locally on your iPhone with zero accounts and zero servers to stay fast, reliable, and completely private.</div>
+          <summary>How does Free vs. Pro Lifetime pricing work?</summary>
+          <div class="faq-answer">Free forever includes up to 2 active alarms at once with 100% of features unlocked. Existing alarms are never disabled or blocked from editing. Paying once ($5.99 USD, one-time, no subscription) unlocks unlimited active alarms forever, with Family Sharing and Restore Purchases in Settings.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Is there cloud sync or account backup?</summary>
+          <div class="faq-answer">No. BetterAlarm intentionally stores all data locally on your iPhone with zero accounts and zero servers to stay fast, reliable, and completely private.</div>
         </details>
       </div>
     </section>
 
     <section class="section">
-      <h2 class="section-title" data-i18n="support.sectionContact">Contact &amp; Feedback</h2>
+      <h2 class="section-title">Contact &amp; Feedback</h2>
       <div class="grid-2">
         <div class="contact-card">
-          <span class="contact-label" data-i18n="support.contactEmailTitle">Email Support</span>
-          <a class="contact-value" href="mailto:heliangrui@gmail.com?subject=betterAlarm%20Support">heliangrui@gmail.com</a>
-          <span class="contact-note" data-i18n="support.contactEmailNote">Include your iOS version and a brief description so we can help quickly.</span>
+          <span class="contact-label">Email Support</span>
+          <a class="contact-value" href="mailto:heliangrui@gmail.com?subject=BetterAlarm%20Support">heliangrui@gmail.com</a>
+          <span class="contact-note">Include your iOS version and a brief description so we can help quickly.</span>
         </div>
         <div class="contact-card">
-          <span class="contact-label" data-i18n="support.contactIssuesTitle">Bug Reports &amp; Suggestions</span>
-          <a class="contact-value" href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer" data-i18n="support.contactIssuesLink">Open GitHub Issues →</a>
-          <span class="contact-note" data-i18n="support.contactIssuesNote">Track known issues or submit feature suggestions publicly on GitHub.</span>
+          <span class="contact-label">Bug Reports &amp; Suggestions</span>
+          <a class="contact-value" href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">Open GitHub Issues →</a>
+          <span class="contact-note">Track known issues or submit feature suggestions publicly on GitHub.</span>
         </div>
       </div>
     </section>
-
     <footer class="site-footer">
-      <span data-i18n="footer.tagline">betterAlarm · Local-first critical alarms for iOS 26.1+</span>
+      <span>BetterAlarm · Local-first future alarms for iOS 26.1+</span>
       <div class="footer-links">
-        <a href="../" data-nav-link data-i18n="nav.overview">Overview</a>
-        <a href="../privacy/" data-nav-link data-i18n="nav.privacy">Privacy</a>
-        <a href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer" data-i18n="footer.issues">GitHub Issues</a>
+        <a href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer">App Store</a>
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">GitHub Issues</a>
       </div>
     </footer>
   </main>
 
-  <script src="../assets/i18n.js" defer></script>
+  <script src="../assets/theme.js" defer></script>
 </body>
 </html>

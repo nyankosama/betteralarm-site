@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F2EE">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D0F0E">
+  <meta name="apple-itunes-app" content="app-id=6840297720">
+  <meta name="description" content="BetterAlarm（iOS 26.1+）使用指南與常見問題：破靜音強響、自動再響、精確延後、週期重複、城市時區與一次買斷說明。">
+  <title>技術支援與 FAQ — BetterAlarm</title>
+  <link rel="canonical" href="https://nyankosama.github.io/betteralarm-site/zh-hant/support/">
+  <link rel="alternate" hreflang="en" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nyankosama.github.io/betteralarm-site/zh-hans/support/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nyankosama.github.io/betteralarm-site/zh-hant/support/">
+  <link rel="alternate" hreflang="ja" href="https://nyankosama.github.io/betteralarm-site/ja/support/">
+  <link rel="alternate" hreflang="ko" href="https://nyankosama.github.io/betteralarm-site/ko/support/">
+  <link rel="alternate" hreflang="x-default" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BetterAlarm">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="技術支援與 FAQ — BetterAlarm">
+  <meta property="og:description" content="BetterAlarm（iOS 26.1+）使用指南與常見問題：破靜音強響、自動再響、精確延後、週期重複、城市時區與一次買斷說明。">
+  <meta property="og:url" content="https://nyankosama.github.io/betteralarm-site/zh-hant/support/">
+  <meta property="og:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="技術支援與 FAQ — BetterAlarm">
+  <meta name="twitter:description" content="BetterAlarm（iOS 26.1+）使用指南與常見問題：破靜音強響、自動再響、精確延後、週期重複、城市時區與一次買斷說明。">
+  <meta name="twitter:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-Hant",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "為何在靜音或專注模式下沒有響鈴？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "請確認已於 iOS「設定 → BetterAlarm」開啟系統鬧鐘（AlarmKit）權限，並確認鬧鐘卡片未顯示未生效徽章。此能力需搭配 iOS 26.1 或更新版本。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "強制關閉 App 或重新啟動 iPhone 後，鬧鐘還會準時響嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "會。主鬧鐘透過 iOS 原生 AlarmKit 直接註冊於系統層，不依賴 App 常駐背景，即使關閉 App 或重啟裝置仍會準時觸發。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以自訂自動再響的間隔與次數嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。點按主頁左上角齒輪圖示（⚙），即可全域調整再響間隔（3／5／10 分鐘）與最多再響次數（3／5／8 次）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "延後一次重複鬧鐘，會改變未來的重複時間嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。延後僅調整本次觸發時刻；當你確認結束後，下一次仍依照原本設定的週期規律排程。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "每月 29／30／31 日的重複鬧鐘遇到小月怎麼辦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "遇到天數較少的月份（如 2 月或 4 月），系統會自動順延至該月最後一天觸發，並在後續大月恢復為原始設定日期。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為何提前 1 天／1 小時的提醒不會突破靜音？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "這是刻意設計：提前通知採一般 iOS 通知發送，提供溫和預告而不打斷靜音；只有主鬧鐘使用 AlarmKit 突破靜音與專注模式。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "跨國旅行時，鎖定城市時區會如何運作？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「當地時間」會隨裝置所在地自動調整；若鎖定特定城市時區（例如東京、紐約、倫敦），無論身在何處均按該城市牆鐘時間準時響鈴，並自動因應夏令時間。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免費版與 Pro 永久買斷有何差別？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "免費版永久支援同時啟用 2 個活躍鬧鐘，所有核心功能 100% 開放，絕不停用或限制編輯已有鬧鐘。一次性買斷 $5.99（無月費訂閱）即可永久解鎖無限活躍鬧鐘，支援家人共享與「恢復購買」。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有提供雲端同步或帳號備份嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有。BetterAlarm 刻意維持純本機儲存、零帳號與零伺服器架構，以確保高可靠度與徹底的隱私保護。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="support" data-site-root="../../">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <a class="brand" href="../../zh-hant/">
+          <img class="brand-icon" src="../../assets/favicon.svg" alt="" width="26" height="26">
+          <span>BetterAlarm</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="nav-link" href="../../zh-hant/">概覽</a>
+          <a class="nav-link" href="../../zh-hant/privacy/">隱私權政策</a>
+          <a class="nav-link" href="../../zh-hant/support/" aria-current="page">技術支援</a>
+        </nav>
+      </div>
+      <div class="controls-row">
+        <nav class="lang-switcher" aria-label="Language">
+          <a class="lang-btn" href="../../support/" hreflang="en">EN</a>
+          <a class="lang-btn" href="../../zh-hans/support/" hreflang="zh-Hans">简中</a>
+          <a class="lang-btn" href="../../zh-hant/support/" hreflang="zh-Hant" aria-current="true">繁中</a>
+          <a class="lang-btn" href="../../ja/support/" hreflang="ja">日本語</a>
+          <a class="lang-btn" href="../../ko/support/" hreflang="ko">한국어</a>
+        </nav>
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="切換淺色／深色主題" title="切換淺色／深色主題">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>技術支援與使用指南</span>
+      </div>
+      <h1>BetterAlarm 使用說明</h1>
+      <p class="lead">快速了解鎖定畫面操作、未確認自動再響、全螢幕延後與確認、週期重複、免費與買斷方案以及疑難排解。</p>
+      <p class="meta-line tabular">支援搭載 iOS 26.1 及以上版本的 iPhone。</p>
+      <div class="cta-row">
+        <a class="appstore-badge" href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.82 1.13-1.95 1-3.09-.97.04-2.15.65-2.84 1.46-.62.72-1.17 1.88-1.02 2.99 1.08.08 2.18-.55 2.86-1.36z"/></svg><span class="appstore-badge-text"><span class="appstore-badge-sub">前往下載</span><span class="appstore-badge-main">App Store</span></span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">響鈴與確認流程</h2>
+      <div class="grid-3">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3>鎖定畫面響鈴（2 動作）</h3>
+          <p>到點破靜音響鈴時，於鎖定畫面「滑動停止」會直接徹底結束本次鬧鐘；點按「延後提醒」則開啟 App 全螢幕處理頁。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3>沒處理自動再響</h3>
+          <p>若未滑停而自然逾時，或在 App 內點「先收起」，系統會預設每 5 分鐘繼續響一次（最多 5 次），並在動態島顯示即時倒數。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3>全螢幕處理頁</h3>
+          <p>點按動態島、鎖定畫面橫幅或「延後提醒」進入全螢幕頁：可選「先收起」、精確「延後提醒」或單擊「確認結束」。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">鎖定畫面與 App 內操作說明</h2>
+      <article class="card">
+        <h3>鎖定畫面（2 個動作）</h3>
+        <div class="action-list">
+          <div class="action-item">
+            <span class="action-tag signal">滑動停止</span>
+            <span class="action-desc">立即確認並徹底結束本次鬧鐘，同步清除剩餘再響排程、提前通知與即時動態；週期鬧鐘自動推進至下一次。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag">延後提醒</span>
+            <span class="action-desc">停止目前響鈴並開啟 BetterAlarm 全螢幕處理頁，讓你設定精確延後時間或確認結束。</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>App 全螢幕處理頁（3 個操作）</h3>
+        <div class="action-list">
+          <div class="action-item">
+            <span class="action-tag">先收起</span>
+            <span class="action-desc">停止本次響鈴並收起畫面，但維持未確認狀態——後續仍會依照設定間隔繼續提醒。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag">延後提醒</span>
+            <span class="action-desc">可選擇 15 分鐘、30 分鐘、1 小時或自訂（10–240 分鐘）。確認後會撤銷剩餘 5 分鐘再響並重新排程精確時刻，不影響週期鬧鐘的原始規律。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag signal">確認結束</span>
+            <span class="action-desc">單擊即可立即確認並結束本次鬧鐘，清除所有後續再響與即時動態；週期鬧鐘將自動接續下一週期。</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">常見問題（FAQ）</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>為何在靜音或專注模式下沒有響鈴？</summary>
+          <div class="faq-answer">請確認已於 iOS「設定 → BetterAlarm」開啟系統鬧鐘（AlarmKit）權限，並確認鬧鐘卡片未顯示未生效徽章。此能力需搭配 iOS 26.1 或更新版本。</div>
+        </details>
+        <details class="faq-item">
+          <summary>強制關閉 App 或重新啟動 iPhone 後，鬧鐘還會準時響嗎？</summary>
+          <div class="faq-answer">會。主鬧鐘透過 iOS 原生 AlarmKit 直接註冊於系統層，不依賴 App 常駐背景，即使關閉 App 或重啟裝置仍會準時觸發。</div>
+        </details>
+        <details class="faq-item">
+          <summary>可以自訂自動再響的間隔與次數嗎？</summary>
+          <div class="faq-answer">可以。點按主頁左上角齒輪圖示（⚙），即可全域調整再響間隔（3／5／10 分鐘）與最多再響次數（3／5／8 次）。</div>
+        </details>
+        <details class="faq-item">
+          <summary>延後一次重複鬧鐘，會改變未來的重複時間嗎？</summary>
+          <div class="faq-answer">不會。延後僅調整本次觸發時刻；當你確認結束後，下一次仍依照原本設定的週期規律排程。</div>
+        </details>
+        <details class="faq-item">
+          <summary>每月 29／30／31 日的重複鬧鐘遇到小月怎麼辦？</summary>
+          <div class="faq-answer">遇到天數較少的月份（如 2 月或 4 月），系統會自動順延至該月最後一天觸發，並在後續大月恢復為原始設定日期。</div>
+        </details>
+        <details class="faq-item">
+          <summary>為何提前 1 天／1 小時的提醒不會突破靜音？</summary>
+          <div class="faq-answer">這是刻意設計：提前通知採一般 iOS 通知發送，提供溫和預告而不打斷靜音；只有主鬧鐘使用 AlarmKit 突破靜音與專注模式。</div>
+        </details>
+        <details class="faq-item">
+          <summary>跨國旅行時，鎖定城市時區會如何運作？</summary>
+          <div class="faq-answer">「當地時間」會隨裝置所在地自動調整；若鎖定特定城市時區（例如東京、紐約、倫敦），無論身在何處均按該城市牆鐘時間準時響鈴，並自動因應夏令時間。</div>
+        </details>
+        <details class="faq-item">
+          <summary>免費版與 Pro 永久買斷有何差別？</summary>
+          <div class="faq-answer">免費版永久支援同時啟用 2 個活躍鬧鐘，所有核心功能 100% 開放，絕不停用或限制編輯已有鬧鐘。一次性買斷 $5.99（無月費訂閱）即可永久解鎖無限活躍鬧鐘，支援家人共享與「恢復購買」。</div>
+        </details>
+        <details class="faq-item">
+          <summary>有提供雲端同步或帳號備份嗎？</summary>
+          <div class="faq-answer">沒有。BetterAlarm 刻意維持純本機儲存、零帳號與零伺服器架構，以確保高可靠度與徹底的隱私保護。</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">聯絡與回饋</h2>
+      <div class="grid-2">
+        <div class="contact-card">
+          <span class="contact-label">電子郵件支援</span>
+          <a class="contact-value" href="mailto:heliangrui@gmail.com?subject=BetterAlarm%20Support">heliangrui@gmail.com</a>
+          <span class="contact-note">來信時請註明您的 iOS 版本與簡要說明，以利快速協助。</span>
+        </div>
+        <div class="contact-card">
+          <span class="contact-label">問題回報與建議</span>
+          <a class="contact-value" href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">前往 GitHub Issues →</a>
+          <span class="contact-note">歡迎於 GitHub 公開回報錯誤或提出功能建議。</span>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <span>BetterAlarm · 專為 iOS 26.1+ 打造的純本機遠期防漏鬧鐘</span>
+      <div class="footer-links">
+        <a href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer">App Store 下載</a>
+        <a href="../../zh-hant/">概覽</a>
+        <a href="../../zh-hant/privacy/">隱私權政策</a>
+        <a href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">GitHub Issues</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../../assets/theme.js" defer></script>
+</body>
+</html>

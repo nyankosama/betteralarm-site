@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F2EE">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D0F0E">
+  <meta name="apple-itunes-app" content="app-id=6840297720">
+  <meta name="description" content="BetterAlarm（iOS 26.1+）の使い方とよくある質問：消音突破、自動再通知、正確なスヌーズ、繰り返し、都市タイムゾーン、買い切り版について。">
+  <title>サポート・FAQ — BetterAlarm</title>
+  <link rel="canonical" href="https://nyankosama.github.io/betteralarm-site/ja/support/">
+  <link rel="alternate" hreflang="en" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nyankosama.github.io/betteralarm-site/zh-hans/support/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nyankosama.github.io/betteralarm-site/zh-hant/support/">
+  <link rel="alternate" hreflang="ja" href="https://nyankosama.github.io/betteralarm-site/ja/support/">
+  <link rel="alternate" hreflang="ko" href="https://nyankosama.github.io/betteralarm-site/ko/support/">
+  <link rel="alternate" hreflang="x-default" href="https://nyankosama.github.io/betteralarm-site/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BetterAlarm">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="サポート・FAQ — BetterAlarm">
+  <meta property="og:description" content="BetterAlarm（iOS 26.1+）の使い方とよくある質問：消音突破、自動再通知、正確なスヌーズ、繰り返し、都市タイムゾーン、買い切り版について。">
+  <meta property="og:url" content="https://nyankosama.github.io/betteralarm-site/ja/support/">
+  <meta property="og:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="サポート・FAQ — BetterAlarm">
+  <meta name="twitter:description" content="BetterAlarm（iOS 26.1+）の使い方とよくある質問：消音突破、自動再通知、正確なスヌーズ、繰り返し、都市タイムゾーン、買い切り版について。">
+  <meta name="twitter:image" content="https://nyankosama.github.io/betteralarm-site/assets/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "マナーモードや集中モード中に鳴りませんでした",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS の「設定 → BetterAlarm」でシステムアラーム（AlarmKit）権限がオンになっているか確認し、アラームカードに未反映バッジが出ていないかご確認ください。iOS 26.1 以降が必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アプリをスワイプ終了したり iPhone を再起動しても鳴りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。メインアラームは iOS 純正の AlarmKit により OS レベルで予約されるため、アプリが終了していても再起動後でも定刻に鳴動します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "自動再通知の間隔や最大回数は変更できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。ホーム画面左上の歯車ボタン（⚙）から、再通知間隔（3・5・10分）と最大回数（3・5・8回）をいつでも変更できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "繰り返しアラームをスヌーズすると、次回の日時もずれますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。スヌーズは今回分のみに適用されます。確認して終了すれば、次回は元の繰り返し基準どおりにスケジュールされます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "毎月 29・30・31 日の繰り返しは短い月でどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2月や4月など日数が足りない月は自動的にその月の最終日に調整され、翌月以降の長い月では元の基準日に戻ります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1日前・1時間前の事前通知が消音モードを破らないのはなぜですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "意図的な仕様です。事前通知は静かに気づけるよう通常の iOS 通知として配信され、マナー・集中モードを突破するのはメインアラームのみです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "旅行や出張時、都市タイムゾーン固定はどう動作しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「現地時間」は現在地に合わせて自動調整されます。東京・ニューヨーク・ロンドンなど特定都市に固定した場合は、どこに滞在していてもその都市の時刻（サマータイム含む）で正確に鳴動します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料プランと Pro 買い切り版の違いは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "無料プランでは同時に有効なアラーム2件まで、すべてのコア機能を制限なく利用できます。設定済みアラームの停止や編集制限はありません。Pro 買い切り版（$5.99・1回払い・サブスクなし）で有効件数の上限が永久に解除され、ファミリー共有と設定画面からの「購入を復元」に対応します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "クラウド同期やアカウントバックアップはありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ありません。高い信頼性と完全なプライバシーを守るため、意図的にアカウント不要・サーバーレスの純ローカル設計としています。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="support" data-site-root="../../">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <a class="brand" href="../../ja/">
+          <img class="brand-icon" src="../../assets/favicon.svg" alt="" width="26" height="26">
+          <span>BetterAlarm</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="nav-link" href="../../ja/">概要</a>
+          <a class="nav-link" href="../../ja/privacy/">プライバシー</a>
+          <a class="nav-link" href="../../ja/support/" aria-current="page">サポート</a>
+        </nav>
+      </div>
+      <div class="controls-row">
+        <nav class="lang-switcher" aria-label="Language">
+          <a class="lang-btn" href="../../support/" hreflang="en">EN</a>
+          <a class="lang-btn" href="../../zh-hans/support/" hreflang="zh-Hans">简中</a>
+          <a class="lang-btn" href="../../zh-hant/support/" hreflang="zh-Hant">繁中</a>
+          <a class="lang-btn" href="../../ja/support/" hreflang="ja" aria-current="true">日本語</a>
+          <a class="lang-btn" href="../../ko/support/" hreflang="ko">한국어</a>
+        </nav>
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="外観テーマを切り替え" title="外観テーマを切り替え">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>サポート・使い方ガイド</span>
+      </div>
+      <h1>BetterAlarm の使い方</h1>
+      <p class="lead">ロック画面の操作、未確認時の自動再通知、全画面での正確なスヌーズと確認終了、繰り返し、料金体系、お問い合わせ先をまとめました。</p>
+      <p class="meta-line tabular">対応環境：iOS 26.1 以降を搭載した iPhone。</p>
+      <div class="cta-row">
+        <a class="appstore-badge" href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.82 1.13-1.95 1-3.09-.97.04-2.15.65-2.84 1.46-.62.72-1.17 1.88-1.02 2.99 1.08.08 2.18-.55 2.86-1.36z"/></svg><span class="appstore-badge-text"><span class="appstore-badge-sub">App Store から</span><span class="appstore-badge-main">ダウンロード</span></span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">鳴動から完了までの流れ</h2>
+      <div class="grid-3">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3>ロック画面で鳴動（2 操作）</h3>
+          <p>マナー・集中モード中でも定刻に鳴動。「スライド停止」で即終了、「スヌーズ」をタップするとアプリの全画面操作画面が開きます。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3>未確認時の自動再通知</h3>
+          <p>スライド停止せずタイムアウトした場合や、アプリ内で「いったん閉じる」を選んだ場合は、初期設定で5分ごとに最大5回再通知し、Dynamic Island にカウントダウンを表示します。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3>アプリ全画面操作</h3>
+          <p>Dynamic Island、ロック画面バナー、または「スヌーズ」から全画面へ移動。「いったん閉じる」、正確な「スヌーズ」、ワンタップの「確認して終了」から選べます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">ロック画面とアプリ内の操作一覧</h2>
+      <article class="card">
+        <h3>ロック画面（2 操作）</h3>
+        <div class="action-list">
+          <div class="action-item">
+            <span class="action-tag signal">スライド停止</span>
+            <span class="action-desc">今回のアラームを即座に確認・完全終了します。残りの再通知枠・事前通知・ライブアクティビティもすべて解除され、繰り返しアラームは次回へ進みます。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag">スヌーズ</span>
+            <span class="action-desc">現在の鳴動を止めて BetterAlarm の全画面画面を開き、正確な再鳴動時間の設定や確認終了を行えます。</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>アプリ全画面画面（3 操作）</h3>
+        <div class="action-list">
+          <div class="action-item">
+            <span class="action-tag">いったん閉じる</span>
+            <span class="action-desc">今の鳴動音を止めて画面を閉じますが「未確認」のまま保持されるため、設定した間隔で自動再通知が続行されます。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag">スヌーズ</span>
+            <span class="action-desc">15分・30分・1時間・カスタム（10〜240分）から選択可能。残りの5分再通知枠をすべて解除して指定時刻に再スケジュールします。繰り返しアラームの次回基準日はずれません。</span>
+          </div>
+          <div class="action-item">
+            <span class="action-tag signal">確認して終了</span>
+            <span class="action-desc">ワンタップで即座に今回のアラームを完了します。後続の再通知とライブアクティビティをすべて終了し、繰り返しアラームは次回予定へ進みます。</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">よくある質問（FAQ）</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>マナーモードや集中モード中に鳴りませんでした</summary>
+          <div class="faq-answer">iOS の「設定 → BetterAlarm」でシステムアラーム（AlarmKit）権限がオンになっているか確認し、アラームカードに未反映バッジが出ていないかご確認ください。iOS 26.1 以降が必要です。</div>
+        </details>
+        <details class="faq-item">
+          <summary>アプリをスワイプ終了したり iPhone を再起動しても鳴りますか？</summary>
+          <div class="faq-answer">はい。メインアラームは iOS 純正の AlarmKit により OS レベルで予約されるため、アプリが終了していても再起動後でも定刻に鳴動します。</div>
+        </details>
+        <details class="faq-item">
+          <summary>自動再通知の間隔や最大回数は変更できますか？</summary>
+          <div class="faq-answer">はい。ホーム画面左上の歯車ボタン（⚙）から、再通知間隔（3・5・10分）と最大回数（3・5・8回）をいつでも変更できます。</div>
+        </details>
+        <details class="faq-item">
+          <summary>繰り返しアラームをスヌーズすると、次回の日時もずれますか？</summary>
+          <div class="faq-answer">いいえ。スヌーズは今回分のみに適用されます。確認して終了すれば、次回は元の繰り返し基準どおりにスケジュールされます。</div>
+        </details>
+        <details class="faq-item">
+          <summary>毎月 29・30・31 日の繰り返しは短い月でどうなりますか？</summary>
+          <div class="faq-answer">2月や4月など日数が足りない月は自動的にその月の最終日に調整され、翌月以降の長い月では元の基準日に戻ります。</div>
+        </details>
+        <details class="faq-item">
+          <summary>1日前・1時間前の事前通知が消音モードを破らないのはなぜですか？</summary>
+          <div class="faq-answer">意図的な仕様です。事前通知は静かに気づけるよう通常の iOS 通知として配信され、マナー・集中モードを突破するのはメインアラームのみです。</div>
+        </details>
+        <details class="faq-item">
+          <summary>旅行や出張時、都市タイムゾーン固定はどう動作しますか？</summary>
+          <div class="faq-answer">「現地時間」は現在地に合わせて自動調整されます。東京・ニューヨーク・ロンドンなど特定都市に固定した場合は、どこに滞在していてもその都市の時刻（サマータイム含む）で正確に鳴動します。</div>
+        </details>
+        <details class="faq-item">
+          <summary>無料プランと Pro 買い切り版の違いは何ですか？</summary>
+          <div class="faq-answer">無料プランでは同時に有効なアラーム2件まで、すべてのコア機能を制限なく利用できます。設定済みアラームの停止や編集制限はありません。Pro 買い切り版（$5.99・1回払い・サブスクなし）で有効件数の上限が永久に解除され、ファミリー共有と設定画面からの「購入を復元」に対応します。</div>
+        </details>
+        <details class="faq-item">
+          <summary>クラウド同期やアカウントバックアップはありますか？</summary>
+          <div class="faq-answer">ありません。高い信頼性と完全なプライバシーを守るため、意図的にアカウント不要・サーバーレスの純ローカル設計としています。</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">お問い合わせ・フィードバック</h2>
+      <div class="grid-2">
+        <div class="contact-card">
+          <span class="contact-label">メールサポート</span>
+          <a class="contact-value" href="mailto:heliangrui@gmail.com?subject=BetterAlarm%20Support">heliangrui@gmail.com</a>
+          <span class="contact-note">お使いの iOS バージョンと状況の簡単な説明を添えてご連絡ください。</span>
+        </div>
+        <div class="contact-card">
+          <span class="contact-label">不具合報告・ご要望</span>
+          <a class="contact-value" href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">GitHub Issues を開く →</a>
+          <span class="contact-note">GitHub 上で公開のバグ報告や機能リクエストを送信できます。</span>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <span>BetterAlarm · iOS 26.1+ 向けローカル完結の予定アラーム</span>
+      <div class="footer-links">
+        <a href="https://apps.apple.com/app/id6840297720" rel="noopener noreferrer">App Store</a>
+        <a href="../../ja/">概要</a>
+        <a href="../../ja/privacy/">プライバシー</a>
+        <a href="https://github.com/nyankosama/betteralarm-site/issues" rel="noopener noreferrer">GitHub Issues</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../../assets/theme.js" defer></script>
+</body>
+</html>
